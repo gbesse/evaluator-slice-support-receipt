@@ -1,0 +1,1 @@
+DESCRIPTION = {'fr': 'Séparer qualité mesurée et couverture de labels par segment', 'en': 'Separate measured quality and label coverage by slice', 'es': 'Separar calidad medida y cobertura de etiquetas por segmento'}

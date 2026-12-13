@@ -1,0 +1,16 @@
+{
+  "rows": [
+    {
+      "id": "x",
+      "slice": "small",
+      "label": null,
+      "prediction": "a"
+    },
+    {
+      "id": "y",
+      "slice": "large",
+      "label": "b",
+      "prediction": "b"
+    }
+  ]
+}

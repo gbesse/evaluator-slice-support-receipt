@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evaluator-slice-support-receipt"
+version = "0.1.0a1"
+description = "FR: Séparer qualité mesurée et couverture de labels par segment | EN: Separate measured quality and label coverage by slice | ES: Separar calidad medida y cobertura de etiquetas por segmento"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+evaluator-slice-support-receipt = "evaluator_slice_support_receipt.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["evaluator_slice_support_receipt*"]
